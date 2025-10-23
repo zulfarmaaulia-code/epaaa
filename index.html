@@ -1,0 +1,222 @@
+<html>
+<head>  
+  <meta charset="UTF-8"> 
+  <title>Selamat Ulang Tahun</title> 
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(180deg, #000000, #1a001a);
+      color: #FFC0CB;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      position: relative;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ff69b4;
+    }
+
+    button {
+      background-color: #FF69B4;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      padding: 25px 30px;
+      font-size: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #ff69b4;
+    }
+
+    button:hover {
+      background-color: #FF1493;
+      transform: scale(1.05);
+    }
+
+    .card {
+      background: rgba(255, 192, 203, 0.15);
+      border: 2px solid #FF69B4;
+      border-radius: 30px;
+      padding: 30px 35px;
+      max-width: 700px;
+      display: none;
+      box-shadow: 0 0 30px #FF69B4;
+      margin-top: 30px;
+      animation: fadeIn 1s ease forwards;
+      overflow: hidden;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Foto utama (bulat) */
+    .foto-utama {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #FF69B4;
+      box-shadow: 0 0 20px #ff69b4;
+      margin-bottom: 20px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    /* Foto tambahan */
+    .foto-galeri {
+      display: flex;
+      gap: 25px;
+      overflow-x: auto;
+      padding: 25px 0;
+      scroll-behavior: smooth;
+    }
+
+    .foto-galeri img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 2px solid #FF69B4;
+      box-shadow: 0 0 15px #ff69b4;
+      transition: transform 0.3s;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .foto-galeri img:hover {
+      transform: scale(1.08);
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -100px;
+      width: 40px;
+      height: 60px;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: rise 10s infinite ease-in;
+    }
+
+    @keyframes rise {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head> 
+
+<body> 
+  <h2 id="judul">klik tombol di bawah ini</h2> 
+  <button id="tombol" onclick="mainMusik()">open</button> 
+
+  <div class="card" id="kartuUcapan"> 
+    <img src="foto1.jpg" alt="Foto Utama" class="foto-utama">
+
+    <!-- Foto-foto tambahan -->
+    <div class="foto-galeri">
+      <img src="foto1.jpg" alt="Foto 1">
+      <img src="foto2.jpg" alt="Foto 2">
+      <img src="foto3.jpg" alt="Foto 3">
+	  <img src="foto4.jpg" alt="foto 4">
+	  <img src="foto5.jpg" alt="foto 5">
+    </div>
+
+    <h2>Selamat Ulang Tahun, Eva Ika Safitri🥳</h2> 
+    <p>dear epaa 💐</p> 
+    <p>selamat ulang tahun, kamu yang hatinya lembut sampai dunia pun ikut tenang setiap kali kamu senyum. 
+	 aku cuma pengen kamu inget, bahwa kamu gak sendiri. 
+	 meskipun kadang dunia terasa rame tapi sunyi, 
+	 meskipun ada hari di mana kamu ngerasa kecil banget di tengah semuanya aku pengen kamu tahu, 
+	 ada manusia yang ngelihat kamu dari sisi yang lain yang selalu bangga sama caramu bertahan, 
+	 sama caramu tetap baik di dunia yang kadang keras banget denganmu.
+	 hari ini bukan cuma tentang tambah umur, tapi tentang semua hal yang udah kamu lewatin dengan berani.
+	 semoga semesta terus ngerangkul kamu dengan cara yang lembut, 
+	 bikin kamu menemukan sebuah rasa tenang di setiap langkah baru yang kamu ambil. 
+	 tetap jadi kamu yang tulus, baik, humble yang sederhana tapi punya cahaya yang gak semua orang punya. 
+	 dan kalau suatu hari kamu capek, ingat ya, kamu masih punya tempat pulang entah itu doa, 
+	 semesta, atau manusia yang kamu anggap seperti rumah. 
+	hari ini semesta seolah berbisik lembut,
+“lihat, ada satu jiwa baik yang sudah bertahan sejauh ini 20 tahun bukan hal yang mudah.”
+dan jujur, aku ikut bangga banget.
+bangga sama kamu yang masih berdiri,
+walau kadang dunia gak selalu nyenengin ga adil sama kamu. 
+
+aku tau gak semua hari kamu penuh warna,
+ada kalanya kamu ngerasa kosong,
+ngerasa sendirian di antara ramai,
+ngerasa semua hal datang sekaligus tanpa sempat bernapas.
+tapi epaa, kamu selalu berhasil ngelewatin semuanya,
+meski pelan, meski kadang sambil nangis,
+tapi kamu tetap maju dan itu luar biasa.
+
+ulang tahun bukan cuma soal bertambahnya usia,
+tapi juga tentang semua perjalanan yang gak semua orang tahu.
+semua air mata yang kamu simpan rapi,
+semua tawa kecil yang kamu ciptain buat nutupin lelah,
+dan semua keberanian yang kamu tanam tanpa butuh tepuk tangan.
+
+hari ini, aku cuma pengen kamu istirahat sebentar dari semua “harus kuat”,
+dan ngerasain hangatnya semua cinta yang pernah kamu beri ke orang lain 
+karena kamu juga pantas dapet itu, bahkan lebih.
+
+semoga tahun ini kamu disembuhin sama hal-hal yang dulu nyakitin kamu.
+semoga kamu dideketin sama hal-hal yang bikin kamu tenang.
+dan semoga kamu gak pernah lagi ngerasa sendirian,
+karena kamu punya banyak orang yang sayang, yang selalu mendoakanmu diam-diam,
+agar kamu terus menemukan alasan buat tersenyum.
+
+selamat ulang tahun, epaa 🥳🫂
+tetap jadi kamu yang lembut tapi kuat,
+yang sederhana tapi berarti,
+yang mungkin gak sadar betapa berartinya keberadaanmu buat banyak orang.
+
+hari ini dunia sedikit lebih hangat,
+karena seseorang seindah kamu dilahirkan.
+	kamu pantas mendapatkan segala hal baik🫶🏻 </p>
+<p> PROUD OF YOU PRINCESS EPAAAA🤏</p> 
+  
+  </div> 
+ 
+
+  <audio id="musik" autoplay loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function mainMusik() {
+      const musik = document.getElementById("musik");
+      const kartu = document.getElementById("kartuUcapan");
+      const tombol = document.getElementById("tombol");
+      const judul = document.getElementById("judul");
+
+      musik.play().catch(() => alert("izinkan browser memutar musik 🎵"));
+      kartu.style.display = "block";
+      tombol.style.display = "none";
+      judul.style.display = "none";
+      buatBalon();
+    }
+
+    function buatBalon() {
+      for (let i = 0; i < 20; i++) {
+        const balon = document.createElement("div");
+        balon.classList.add("balloon");
+        const warna = ["#FF69B4", "#FFB6C1", "#FF1493", "#FFD1DC", "#FFC0CB"];
+        balon.style.background = warna[Math.floor(Math.random() * warna.length)];
+        balon.style.left = Math.random() * 100 + "vw";
+        balon.style.animationDuration = 8 + Math.random() * 5 + "s";
+        balon.style.width = 30 + Math.random() * 30 + "px";
+        balon.style.height = 40 + Math.random() * 40 + "px";
+        document.body.appendChild(balon);
+
+        setTimeout(() => balon.remove(), 10000);
+      }
+    }
+  </script>   
+</body>
+</html>
